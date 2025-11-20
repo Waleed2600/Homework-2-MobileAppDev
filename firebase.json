@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "csc4360-message-board",
+          "appId": "1:230995363364:android:8a943e01b86c0aecc9fab1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "csc4360-message-board",
+          "configurations": {
+            "android": "1:230995363364:android:8a943e01b86c0aecc9fab1"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
